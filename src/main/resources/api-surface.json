@@ -1,7 +1,7 @@
 {
   "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
   "total_endpoints": 320,
-  "implemented_count": 220,
+  "implemented_count": 233,
   "static_config_files": [
     "/ad_config_v2",
     "/config/ad_config.json",
@@ -1536,17 +1536,17 @@
     {
       "path": "/quint/media/batchDownloadInfo",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.media",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/media/downloadInfo",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.media",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1560,9 +1560,9 @@
     {
       "path": "/quint/media/retryDownloadInfo",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.media",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1624,41 +1624,41 @@
     {
       "path": "/quint/order/coinAgency/createOrder",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/order/coinAgency/payOrders",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/order/coinAgency/saleOrders",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/order/paidVideo/adUnlockCount",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/order/paidVideo/renewal/cancel",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -1672,33 +1672,33 @@
     {
       "path": "/quint/order/pay/google/inapp/verify",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/order/pay/user/check",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.order",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/qiniu/app/multipleFileToken",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.qiniu",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/qiniu/app/token",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.qiniu",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2570,8 +2570,8 @@
       "method": "GET",
       "module": "quint.media",
       "note": "dynamic @Path segment (e.g. downloadInfo/playInfo variants); literal value supplied at call sites",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     },
     {
