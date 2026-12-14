@@ -1,7 +1,7 @@
 {
   "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
   "total_endpoints": 320,
-  "implemented_count": 36,
+  "implemented_count": 99,
   "static_config_files": [
     "/ad_config_v2",
     "/config/ad_config.json",
@@ -1904,265 +1904,265 @@
     {
       "path": "/quint/user/coinAgency/captcha/bind/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/coinAgency/captcha/sale/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/coinAgency/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/exist/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/email/forgot/captcha/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/email/forgot/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/login",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/login/history/accounts",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/proof/captcha/checkAndLogin",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/proof/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/pwd/reset",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/register/captcha/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/register/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/register/newCheck",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/email/registerAndLogin",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/facebookBind/checkFacebookLogin",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/interest/my/labels",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/interest/setting",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/interest/user/labels",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/loginReward/get",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/loginReward/popupAck",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/loginReward/receive",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/mobile/email/captcha/login",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/mobile/email/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/user/mobile/email/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/mobile/email/check/email",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/popup/expiredVipDiscount/info",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/popup/info",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/popup/location/home",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/popup/location/log",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/popup/location/vpn",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/shield/setInfo",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/user/uid2/token/generate",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.user",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2192,185 +2192,185 @@
     {
       "path": "/user/behavior/app/adCampaign/report",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/favorites/tvLive/add",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/favorites/tvLive/delete",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/favorites/tvLive/page",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/feedback/recommendation",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/feedback/v2/tvLive/add",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/availableVote",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/history/ranking",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/star/marquee",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/star/ranking",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/star/ranking/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/star/signin",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/signin/num",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/userVoteRecords",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/vote",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/vote/record",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/vote/reward",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/star/voteRecordByStarId",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/watchLater/add",
       "method": "PUT",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/watchLater/count",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/watchLater/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/behavior/app/watchLater/remove",
       "method": "DELETE",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/behavior/app/watchLater/watched",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.behavior",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2464,49 +2464,49 @@
     {
       "path": "/user/simpleInfo/byId",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.simpleInfo",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/simpleInfoAndVipInfo",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.simpleInfoAndVipInfo",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/vip/all",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.vip",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/vip/allWithExpire",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.vip",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/vip/myVipInfo",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.vip",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/vipPromo/label",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.vipPromo",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2602,8 +2602,8 @@
       "path": "/quint/user/qrcode/{path}",
       "method": "GET",
       "module": "quint.user",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     },
     {
