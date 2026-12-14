@@ -19,7 +19,7 @@ public class UserSocialAction {
 
     public enum ActionType {
         WATCH_LATER, TV_LIVE_FAVORITE, STAR_VOTE, STAR_SIGNIN,
-        FAVORITE, WANT_WATCH, RESERVE
+        FAVORITE, WANT_WATCH, RESERVE, SHORTS_LIKE
     }
 
     @Id
