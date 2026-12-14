@@ -1,7 +1,7 @@
 {
   "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
   "total_endpoints": 320,
-  "implemented_count": 99,
+  "implemented_count": 159,
   "static_config_files": [
     "/ad_config_v2",
     "/config/ad_config.json",
@@ -284,57 +284,57 @@
     {
       "path": "/dynamic/app/add/post/browse",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.add",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/dynamic/app/private/add/post/vote",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.private",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/dynamic/app/star/square/hot/config",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.star",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/dynamic/app/star/vote/switch",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.star",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/dynamic/app/talk/category/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.talk",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/dynamic/app/talk/category/square/talk/carousel",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.talk",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/dynamic/app/talk/category/square/talk/page",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "dynamic.talk",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1072,409 +1072,409 @@
     {
       "path": "/quint/dynamic/comment/add/v1",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/comment/delete",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/comment/getSubMoreList/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/comment/page/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/community/cancel/square/group/hint",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/community/feed/post",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/community/follow/post/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/community/follow/post/unread",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/community/get/recommend/follow",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/community/getHotSearchTalk",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/community/popular/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/community/read/follow/post",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/community/v2/home",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/group/dynamic/liked",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/group/follow",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/group/following/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/movies/page",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/post/findByUserId",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/post/get",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/delete",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/private/findNotScoredMedia",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/get/post/content/info",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/get/post/score/detail",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/get/score/detail",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/new/publish",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/private/new/publish/v2",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/private/post/findByPage",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/private/update/score",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/follow",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/follow/visit",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/getFanList",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/relation/getFollowList",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/removeFans",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/up/follow",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/up/isFollow",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/relation/updateUnReadFan",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/short/video/page",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/star/page",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/addVote",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/dynamic/talk/category",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/config",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/dynamic/list/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/getCommentCustomList/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/getCommentCustomListWithPage/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/getContentStat",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/getStatus",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/getTabDetail",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/talk/searchList",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/translate/comment/v1",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/translate/post",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/dynamic/translate/showTranslateButton",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.dynamic",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2619,8 +2619,8 @@
       "method": "GET",
       "module": "quint.dynamic",
       "note": "shares the '/quint/dynamic/comment/{path}' template with the POST entry below; GET variant returns a paginated CommentItemBean list (id/pagingDirection/size params)",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     },
     {
@@ -2628,8 +2628,8 @@
       "method": "POST",
       "module": "quint.dynamic",
       "note": "shares the '/quint/dynamic/comment/{path}' template with the GET entry above; POST variant returns CommentNotifyItemBean list",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     },
     {
