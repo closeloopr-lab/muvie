@@ -54,6 +54,33 @@ driver for anything beyond local testing.
 Maven Central isn't reachable from here (see earlier note in git history).
 Build on your own machine and send me any compiler errors.
 
+## Full confirmed API surface
+
+**Live Swagger doc (no server needed to view it):**
+https://claude.ai/artifact/Wa4x6W1ozhC33bZ3LrWLPg
+
+320 endpoint paths — the entire confirmed surface, not just the core loop —
+were extracted directly from literal strings and `@SerializedName`-annotated
+model fields in the researched client's own decompiled/dex-verified code.
+All 320 are routable in this backend:
+
+- 8 have a genuine original implementation (see the table below).
+- The other 312 are served by `UnimplementedEndpointController`, which loads
+  `src/main/resources/api-surface.json` (the full registry: path, module,
+  and an honestly-labeled inferred HTTP method) and responds `501` with the
+  path/module/confidence info rather than a bare `404` — so the full client
+  surface is reachable and self-documenting, without pretending to have
+  business logic we never captured.
+- `src/main/resources/static/openapi.json` is the same registry rendered as
+  an OpenAPI 3.0.3 spec (also what the published Swagger doc above renders).
+  HTTP methods on the 312 unimplemented paths are a **naming-convention
+  guess** (no Retrofit annotations survived decompilation to confirm them) —
+  flagged per-operation as `x-method-confidence`.
+- 4 more paths (`*.json` / `ad_config_v2`) look like static CDN-served
+  config files rather than API calls (consistent with the `static.ussss.cc`
+  / `static.tudason.com` config domains found during the original PCAP/code
+  research) and are listed separately in `api-surface.json`, not routed here.
+
 ## Confirmed real endpoints implemented here
 
 | Method | Path (confirmed) | What it does here |

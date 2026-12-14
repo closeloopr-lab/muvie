@@ -1,0 +1,2253 @@
+{
+  "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
+  "total_endpoints": 320,
+  "implemented_count": 8,
+  "static_config_files": [
+    "/ad_config_v2",
+    "/config/ad_config.json",
+    "/config/app_config.json",
+    "/config/subtitle_host.json"
+  ],
+  "endpoints": [
+    {
+      "path": "/account/app/point-coin-migration/confirm",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "account.point-coin-migration",
+      "implemented": false
+    },
+    {
+      "path": "/account/app/point-coin-migration/preview",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "account.point-coin-migration",
+      "implemented": false
+    },
+    {
+      "path": "/account/app/vc/record/pageByUserId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "account.vc",
+      "implemented": false
+    },
+    {
+      "path": "/activity/game/app/home/getHome",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "activity.game",
+      "implemented": false
+    },
+    {
+      "path": "/activity/game/app/home/list/miniGames",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "activity.game",
+      "implemented": false
+    },
+    {
+      "path": "/activity/game/app/home/list/mobileGames",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "activity.game",
+      "implemented": false
+    },
+    {
+      "path": "/activity/game/app/home/navigationBar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "activity.game",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchAlbum",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchAll",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchStar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchSynonym",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchTalk",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/searchUser",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/v3/searchContent",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/aggregation/search/v4/searchContent",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "aggregation.search",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/channel/recommend/getPop",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.channel",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/group/detailByStarId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.group",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/homePage/recommendContent/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.homePage",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/homepage/recommend",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.homepage",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/movieDrama/playEndRecommendPlaylist",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.movieDrama",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/recommendRanking/short/navigationBar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.recommendRanking",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/search/getConfigJump",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.search",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/search/list/searchPage",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.search",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/search/tvLive/searchLenovo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.search",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/blister",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/featuredPopup",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/latestCreatedShorts",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/series/info",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/share/link",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/cms/app/shorts/tagAggregateList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "cms.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/commodity/app/market/vip/goods/shortRight",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "commodity.market",
+      "implemented": false
+    },
+    {
+      "path": "/config/app/ad/campaignInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "config.ad",
+      "implemented": false
+    },
+    {
+      "path": "/config/app/business/switches",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "config.business",
+      "implemented": false
+    },
+    {
+      "path": "/config/app/pageRateLimit/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "config.pageRateLimit",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/add/post/browse",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.add",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/private/add/post/vote",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.private",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/star/square/hot/config",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.star",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/star/vote/switch",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.star",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/talk/category/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.talk",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/talk/category/square/talk/carousel",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.talk",
+      "implemented": false
+    },
+    {
+      "path": "/dynamic/app/talk/category/square/talk/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "dynamic.talk",
+      "implemented": false
+    },
+    {
+      "path": "/in/art/STAR",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "in.art",
+      "implemented": false
+    },
+    {
+      "path": "/in/buy",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "in.buy",
+      "implemented": false
+    },
+    {
+      "path": "/in/help2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "in.help2",
+      "implemented": false
+    },
+    {
+      "path": "/in/proxyPay/buy",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "in.proxyPay",
+      "implemented": false
+    },
+    {
+      "path": "/live/app/tv/channel/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "live.tv",
+      "implemented": false
+    },
+    {
+      "path": "/live/app/tv/channel/type/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "live.tv",
+      "implemented": false
+    },
+    {
+      "path": "/media/subtitling/getSubtitlingContent",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "media.subtitling",
+      "implemented": false
+    },
+    {
+      "path": "/message/app/recall/incentive",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "message.recall",
+      "implemented": false
+    },
+    {
+      "path": "/order/app/pay/vip/subscription/cancel",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "order.pay",
+      "implemented": false
+    },
+    {
+      "path": "/quint/ab/configs/query",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.ab",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/detail",
+      "method": "get",
+      "method_confidence": "implemented_in_this_project",
+      "module": "quint.album",
+      "implemented": true
+    },
+    {
+      "path": "/quint/album/home",
+      "method": "get",
+      "method_confidence": "implemented_in_this_project",
+      "module": "quint.album",
+      "implemented": true
+    },
+    {
+      "path": "/quint/album/home/config",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/home/module",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/home/upInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/recommend",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/recommendByRanking",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/album/search/recommend",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.album",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/cancel",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/checkVipSubscription",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/loggedIn/devices",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/loggedIn/logout",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/logoutWithFcmToken",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/masterDevice/checkCaptcha",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/masterDevice/sendCaptcha",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/mobile/login",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/refresh",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/sendCancelCaptcha",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/sendCaptcha",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/sendEmailCancelCaptcha",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/third/login",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/userInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/auth/verifyEmailCancelCaptcha",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.auth",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/addShortWatchHistory",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/addWatchHistory",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/aggregate/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/checkboxList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/clearInvalid",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/collect/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/collect/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/collect/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/content/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/content/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/content/page/v2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/content/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/detail",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/album/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/appeal/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/delBatchWatchHistory",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/episode/ad/isGray",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/episode/ad/query",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/episode/ad/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/favorites/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/favorites/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/feedback/report/user/v1",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/feedback/report/video",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/feedback/v2/subtitle/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/findBatchWatchHistory",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/findBatchWatchHistory/v2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/floatingWindow/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/floatingWindow/shorts/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/reserve/cancelBatch",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/reserve/operation",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/reserve/reserveList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/reserve/reserveList/v2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/reserve/status",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/startScreen/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/ugc/movie",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/ugc/series",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/wantWatch/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/wantWatch/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/wantWatch/wish/cancel",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/wantWatch/wish/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/behavior/app/wantWatch/wish/list/batchDel",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/banner/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/goods/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/goods/passport",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/goods/passportByCode",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/market/vip/goods/v3/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/paidVideoGoods/userViewable/V2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/preferentialLog/ack",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/user/rights/query",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/commodity/vip/privilege/tv/rightsInterests",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.commodity",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/ad/abTest",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/ad/config/v2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/ad/path/config",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/domain/subtitles",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/home/popup",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/tip",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.config",
+      "implemented": false
+    },
+    {
+      "path": "/quint/config/version/info/get",
+      "method": "get",
+      "method_confidence": "implemented_in_this_project",
+      "module": "quint.config",
+      "implemented": true
+    },
+    {
+      "path": "/quint/create/assessment",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.create",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/comment/add/v1",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/comment/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/comment/getSubMoreList/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/comment/page/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/cancel/square/group/hint",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/feed/post",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/follow/post/list",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/follow/post/unread",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/get/recommend/follow",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/getHotSearchTalk",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/popular/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/read/follow/post",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/community/v2/home",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/group/dynamic/liked",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/group/follow",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/group/following/list",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/movies/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/post/findByUserId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/post/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/findNotScoredMedia",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/get/post/content/info",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/get/post/score/detail",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/get/score/detail",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/new/publish",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/new/publish/v2",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/post/findByPage",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/private/update/score",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/follow",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/follow/visit",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/getFanList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/getFollowList",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/removeFans",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/up/follow",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/up/isFollow",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/relation/updateUnReadFan",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/short/video/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/star/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/addVote",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/category",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/config",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/dynamic/list/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/getCommentCustomList/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/getCommentCustomListWithPage/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/getContentStat",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/getStatus",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/getTabDetail",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/talk/searchList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/translate/comment/v1",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/translate/post",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/dynamic/translate/showTranslateButton",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.dynamic",
+      "implemented": false
+    },
+    {
+      "path": "/quint/gift/bannerConfigInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.gift",
+      "implemented": false
+    },
+    {
+      "path": "/quint/homePage/getHome",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.homePage",
+      "implemented": false
+    },
+    {
+      "path": "/quint/homePage/navigationBar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.homePage",
+      "implemented": false
+    },
+    {
+      "path": "/quint/homePage/unreadQty",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.homePage",
+      "implemented": false
+    },
+    {
+      "path": "/quint/info/byId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.info",
+      "implemented": false
+    },
+    {
+      "path": "/quint/info/edit",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.info",
+      "implemented": false
+    },
+    {
+      "path": "/quint/intimacy/byId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.intimacy",
+      "implemented": false
+    },
+    {
+      "path": "/quint/media/batchDownloadInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.media",
+      "implemented": false
+    },
+    {
+      "path": "/quint/media/downloadInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.media",
+      "implemented": false
+    },
+    {
+      "path": "/quint/media/playInfo",
+      "method": "get",
+      "method_confidence": "implemented_in_this_project",
+      "module": "quint.media",
+      "implemented": true
+    },
+    {
+      "path": "/quint/media/retryDownloadInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.media",
+      "implemented": false
+    },
+    {
+      "path": "/quint/message/community/read",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.message",
+      "implemented": false
+    },
+    {
+      "path": "/quint/message/station/getGroupsByType",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.message",
+      "implemented": false
+    },
+    {
+      "path": "/quint/message/station/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.message",
+      "implemented": false
+    },
+    {
+      "path": "/quint/message/subscribe",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.message",
+      "implemented": false
+    },
+    {
+      "path": "/quint/movieDrama/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.movieDrama",
+      "implemented": false
+    },
+    {
+      "path": "/quint/movieDrama/getMovieDramaPartAttr",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.movieDrama",
+      "implemented": false
+    },
+    {
+      "path": "/quint/movieDrama/getRelatedVideo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.movieDrama",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/coinAgency/createOrder",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/coinAgency/payOrders",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/coinAgency/saleOrders",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/paidVideo/adUnlockCount",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/paidVideo/renewal/cancel",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/paidVideo/unlock",
+      "method": "post",
+      "method_confidence": "implemented_in_this_project",
+      "module": "quint.order",
+      "implemented": true
+    },
+    {
+      "path": "/quint/order/pay/google/inapp/verify",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/order/pay/user/check",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.order",
+      "implemented": false
+    },
+    {
+      "path": "/quint/qiniu/app/multipleFileToken",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.qiniu",
+      "implemented": false
+    },
+    {
+      "path": "/quint/qiniu/app/token",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.qiniu",
+      "implemented": false
+    },
+    {
+      "path": "/quint/recommendRanking/more/v3",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.recommendRanking",
+      "implemented": false
+    },
+    {
+      "path": "/quint/recommendRanking/navigationBar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.recommendRanking",
+      "implemented": false
+    },
+    {
+      "path": "/quint/recommendRanking/shorts/getRecommendList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.recommendRanking",
+      "implemented": false
+    },
+    {
+      "path": "/quint/reserve/more",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.reserve",
+      "implemented": false
+    },
+    {
+      "path": "/quint/screenshot/img/save",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.screenshot",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/hotRankClassify",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/tag/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/v1/search",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/v3/searchLeaderboard",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/search/v3/searchLenovo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.search",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/batchGetShortsPlayInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/doLike",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/feedTabs",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/getNextShorts",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/getShortsDetail",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/getShortsRecommendList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/modulesV2",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/shorts/navigationBar",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.shorts",
+      "implemented": false
+    },
+    {
+      "path": "/quint/star/homePage",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.star",
+      "implemented": false
+    },
+    {
+      "path": "/quint/star/homePage/content",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.star",
+      "implemented": false
+    },
+    {
+      "path": "/quint/star/homePage/photos",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.star",
+      "implemented": false
+    },
+    {
+      "path": "/quint/star/movies/searchList",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.star",
+      "implemented": false
+    },
+    {
+      "path": "/quint/update/calendar",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.update",
+      "implemented": false
+    },
+    {
+      "path": "/quint/update/list",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.update",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/coinAgency/captcha/bind/check",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/coinAgency/captcha/sale/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/coinAgency/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/exist/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/forgot/captcha/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/forgot/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/login",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/login/history/accounts",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/proof/captcha/checkAndLogin",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/proof/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/pwd/reset",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/register/captcha/check",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/register/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/register/newCheck",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/email/registerAndLogin",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/facebookBind/checkFacebookLogin",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/interest/my/labels",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/interest/setting",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/interest/user/labels",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/loginReward/get",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/loginReward/popupAck",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/loginReward/receive",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/mobile/email/captcha/login",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/mobile/email/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/mobile/email/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/mobile/email/check/email",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/popup/expiredVipDiscount/info",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/popup/info",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/popup/location/home",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/popup/location/log",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/popup/location/vpn",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/shield/setInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/user/uid2/token/generate",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.user",
+      "implemented": false
+    },
+    {
+      "path": "/quint/usertask/doTask/daily",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.usertask",
+      "implemented": false
+    },
+    {
+      "path": "/quint/usertask/passport/shortPlay/queryJumpConfig",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "quint.usertask",
+      "implemented": false
+    },
+    {
+      "path": "/user/app/vipcode/submitVipCodeV2",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.vipcode",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/adCampaign/report",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/favorites/tvLive/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/favorites/tvLive/delete",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/favorites/tvLive/page",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/feedback/recommendation",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/feedback/v2/tvLive/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/availableVote",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/history/ranking",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/marquee",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/ranking",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/ranking/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/signin",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/signin/num",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/userVoteRecords",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/vote",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/vote/record",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/vote/reward",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/star/voteRecordByStarId",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/watchLater/add",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/watchLater/count",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/watchLater/list",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/watchLater/remove",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/behavior/app/watchLater/watched",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.behavior",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/captcha/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/countryCode/get",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/forgot/captcha/check",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/forgot/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/login",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/pwd/reset",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/query",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobile/registerAndLogin",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobile",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobileBind/bind/submit",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobileBind",
+      "implemented": false
+    },
+    {
+      "path": "/user/mobileBind/captcha/send",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.mobileBind",
+      "implemented": false
+    },
+    {
+      "path": "/user/simpleInfo/byId",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.simpleInfo",
+      "implemented": false
+    },
+    {
+      "path": "/user/simpleInfoAndVipInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.simpleInfoAndVipInfo",
+      "implemented": false
+    },
+    {
+      "path": "/user/vip/all",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.vip",
+      "implemented": false
+    },
+    {
+      "path": "/user/vip/allWithExpire",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.vip",
+      "implemented": false
+    },
+    {
+      "path": "/user/vip/myVipInfo",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.vip",
+      "implemented": false
+    },
+    {
+      "path": "/user/vipPromo/label",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "user.vipPromo",
+      "implemented": false
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/cards/exchange",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "usertask.short-drama",
+      "implemented": false
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/cards/exchange/quote",
+      "method": "post",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "usertask.short-drama",
+      "implemented": false
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/sign-in",
+      "method": "post",
+      "method_confidence": "implemented_in_this_project",
+      "module": "usertask.short-drama",
+      "implemented": true
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/tasks",
+      "method": "get",
+      "method_confidence": "implemented_in_this_project",
+      "module": "usertask.short-drama",
+      "implemented": true
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/tasks/ad/reward/verify",
+      "method": "post",
+      "method_confidence": "implemented_in_this_project",
+      "module": "usertask.short-drama",
+      "implemented": true
+    },
+    {
+      "path": "/usertask/app/short-drama/coin/tasks/first-notification/reward",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "usertask.short-drama",
+      "implemented": false
+    },
+    {
+      "path": "/usertask/app/striking/task",
+      "method": "get",
+      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "module": "usertask.striking",
+      "implemented": false
+    }
+  ]
+}
