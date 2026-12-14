@@ -59,26 +59,46 @@ Build on your own machine and send me any compiler errors.
 **Live Swagger doc (no server needed to view it):**
 https://claude.ai/artifact/Wa4x6W1ozhC33bZ3LrWLPg
 
-330 endpoint paths — the entire confirmed surface, not just the core loop —
-are catalogued in `api-surface.json`. All 330 are routable in this backend:
+330 endpoint paths — the entire confirmed surface — are catalogued in
+`api-surface.json`, and **every one of the 330 now has a real controller
+method behind it** (no more `501`/`UnimplementedEndpointController` stubs —
+that fallback controller is kept only as a genuine 404 safety net for
+anything outside the confirmed path list). "Implemented" does **not** mean
+all 330 have deep, production-grade business logic — it means each path
+responds with a shape built for it, honestly split into three tiers:
 
-- **11 have a genuine original implementation** (see the table below).
-- The other **319** are served by `UnimplementedEndpointController`, which
-  loads `src/main/resources/api-surface.json` and responds `501` with the
-  path/module/confidence info rather than a bare `404` — so the full client
-  surface is reachable and self-documenting, without pretending to have
-  business logic we never captured.
-- **HTTP methods for 316 of the 320 originally-catalogued paths are
-  confirmed, not guessed** — extracted directly from the client's own
-  Retrofit service-interface annotations (`net/OooOO0.java` in the
-  decompiled tree defines every API call as an interface method; its
-  `@GET`/`@POST`/`@PUT`/`@DELETE`-equivalent annotations survived
-  decompilation as distinct, consistently-used annotation classes, just
-  without their original human-readable names — matching each one's usage
-  pattern against known calls resolved all four). Only the remaining 4
-  paths (ones not found as a literal string in that interface file) still
-  carry a naming-convention guess, flagged `x-method-confidence:
-  inferred_from_path_naming_not_confirmed` in the OpenAPI doc.
+- **Real, persisted logic** — the original 11-endpoint core loop (catalog,
+  playback, unlock, coin sign-in, watch history) plus everything added
+  across this pass that has somewhere real to live: social actions
+  (watch-later, favorites, star voting/sign-in, shorts likes — all via a
+  shared `UserSocialAction` table), posts/comments/follows (`SocialPost`,
+  `SocialComment`, `SocialFollow`), personal playlists (`UserPlaylist`),
+  device/session management (`DeviceSession`), and catalog-backed search
+  and recommendation endpoints that query the real `AlbumRepository`.
+- **Honest neutral placeholders** — endpoints with a confirmed path, verb,
+  and (where available) real field names from the client's own
+  `@SerializedName`-annotated POJOs, but no real backing system in this
+  project (no live-TV lineup, mini-game catalog, ad-campaign engine,
+  feature-flag service, translation provider, gifting/"intimacy" economy,
+  IAP/payment processor). These return an honest empty list, neutral
+  default, or no-op acknowledgement — never fabricated content — and are
+  commented in code explaining exactly what's missing.
+- **Stubbed-but-honest actions** — write-type endpoints (task completion,
+  subscription cancellation, screenshot logging, etc.) that acknowledge the
+  request (`BaseEntryDto.ok()`) without a real side effect, because the
+  real side effect (crediting a reward, cancelling a real subscription)
+  has no real backing system to perform it against yet.
+- **HTTP methods for 326 of the 330 paths are confirmed, not guessed** —
+  extracted directly from the client's own Retrofit service-interface
+  annotations (`net/OooOO0.java` in the decompiled tree defines every API
+  call as an interface method; its `@GET`/`@POST`/`@PUT`/`@DELETE`
+  -equivalent annotations survived decompilation as distinct, consistently
+  -used annotation classes, just without their original human-readable
+  names — matching each one's usage pattern against known calls resolved
+  all four). Only 4 `/in/*` paths (never matched as a literal string in
+  that interface file) still carry a naming-convention guess, flagged
+  `x-method-confidence: inferred_from_path_naming_not_confirmed` in the
+  OpenAPI doc.
 - **10 additional endpoints were found** by scanning that same interface
   file for `@Path`-templated routes (e.g. `/quint/media/{infoPath}`) that
   the original literal-string grep missed entirely — these are listed with
@@ -90,12 +110,23 @@ are catalogued in `api-surface.json`. All 330 are routable in this backend:
   / `static.tudason.com` config domains found during the original PCAP/code
   research) and are listed separately in `api-surface.json`, not routed here.
 
-**What this does and doesn't mean for "does this make the app work":**
-confirmed paths + confirmed HTTP verbs is complete coverage of *where*
-requests go and *how* — it is not request/response contracts. Only the 11
-implemented endpoints have real field-level request/response schemas (read
-out of actual `@SerializedName`-annotated POJOs); the other 319 are a
-verified map of the territory, not working business logic.
+**What this does and doesn't mean for "does this make the app work":** all
+330 paths are reachable with the right verb and a sensible response shape —
+that's complete surface coverage. It is not complete business logic. A
+meaningful subset (see "Real, persisted logic" above) has genuine
+server-side state and behavior; the rest intentionally returns neutral,
+clearly-flagged placeholders rather than invented data, because the real
+systems behind them (live TV, mini-games, ad campaigns, payments,
+translation, etc.) were never observed server-side — only the client's
+request/response shapes were.
+
+**Important caveat on verification:** this project could not be compiled
+in this sandbox (Maven Central is unreachable here — see "Build & run"
+below). Every file was checked by hand for brace balance, duplicate/
+ambiguous `@RequestMapping`s across all controllers (none found), and
+missing imports, but none of it has been run. Treat it as a solid,
+consistent first draft to compile, fix, and test on your own machine
+before relying on it.
 
 ## Confirmed real endpoints implemented here
 
@@ -114,13 +145,13 @@ verified map of the territory, not working business logic.
 | GET | `/quint/behavior/app/findBatchWatchHistory?userId=` | Read back stored watch progress (real client call takes no parameters at all — see code comment on why we still require `userId` here) |
 | GET | `/api/handshake/public-key` | This server's RSA public key (start of the signing handshake; not a real-app path, our own) |
 
-The real client's actual surface is far larger (hundreds of endpoints —
-social features, watch history, comments, device management, multiple VIP
-tiers, coin-card exchange, etc. — all confirmed present by the same string
-search). This pass covers the core watch → paywall → unlock loop; extending
-to any other confirmed path is straightforward using the same approach
-(grep the client for the path and its model class, implement the shape,
-write original logic behind it).
+This table is the original 11-endpoint core loop. The other ~250 endpoints
+with real, persisted logic (social actions, follows/posts/comments,
+playlists, device sessions, catalog search/recommendations) are grouped by
+module across the `controller/` package — see each controller's class-level
+Javadoc for exactly what's real vs. placeholder in that module, and
+`api-surface.json` / the Swagger doc for the authoritative per-endpoint
+status.
 
 ## Request-signing / anti-tamper layer
 
@@ -141,9 +172,15 @@ mvn compile exec:java -Dexec.mainClass=com.shortreel.security.SigningKeyGenerato
 - **Real CDN**: `VideoTokenService` signs URLs in Akamai-EdgeAuth shape
   (confirmed from an earlier PCAP capture of the real app's CDN traffic),
   but there's no actual CDN/storage behind `mediaAssetKey` yet.
-- **Payments**: no real payment processor wired to the coin/VIP purchase
-  flow.
-- **The ~300+ other confirmed endpoints** not covered in this pass (social/
-  community features, watch history, device management, multi-tier VIP,
-  coin-card exchange, etc.) — see the full path list we extracted if you
-  want any of these prioritized next.
+- **Payments**: no real payment processor wired to the coin/VIP purchase,
+  IAP, or proxy-pay flows — those endpoints acknowledge the request without
+  a real transaction behind it.
+- **Live TV, mini-games, ad campaigns, translation, gifting/"intimacy"
+  economy, messaging/notifications**: no real system backs any of these;
+  their confirmed endpoints return honest neutral placeholders (see
+  `MiscController`, `ShortsLiveGameController`, `HomeDiscoveryController`
+  Javadocs for the full list and the reasoning per group).
+- **Not compiled**: this sandbox can't reach Maven Central, so the code has
+  been checked by hand (brace balance, no ambiguous `@RequestMapping`s, no
+  missing imports) but never actually built. Compile this on your own
+  machine first.

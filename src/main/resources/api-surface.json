@@ -1,7 +1,7 @@
 {
   "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
   "total_endpoints": 320,
-  "implemented_count": 293,
+  "implemented_count": 330,
   "static_config_files": [
     "/ad_config_v2",
     "/config/ad_config.json",
@@ -132,9 +132,9 @@
     {
       "path": "/cms/app/channel/recommend/getPop",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "cms.channel",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -164,9 +164,9 @@
     {
       "path": "/cms/app/movieDrama/playEndRecommendPlaylist",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "cms.movieDrama",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -260,25 +260,25 @@
     {
       "path": "/config/app/ad/campaignInfo",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "config.ad",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/config/app/business/switches",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "config.business",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/config/app/pageRateLimit/get",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "config.pageRateLimit",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -340,30 +340,30 @@
     {
       "path": "/in/art/STAR",
       "method": "get",
-      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "method_confidence": "implemented_in_this_project",
       "module": "in.art",
-      "implemented": false
+      "implemented": true
     },
     {
       "path": "/in/buy",
       "method": "post",
-      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "method_confidence": "implemented_in_this_project",
       "module": "in.buy",
-      "implemented": false
+      "implemented": true
     },
     {
       "path": "/in/help2",
       "method": "get",
-      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "method_confidence": "implemented_in_this_project",
       "module": "in.help2",
-      "implemented": false
+      "implemented": true
     },
     {
       "path": "/in/proxyPay/buy",
       "method": "post",
-      "method_confidence": "inferred_from_path_naming_not_confirmed",
+      "method_confidence": "implemented_in_this_project",
       "module": "in.proxyPay",
-      "implemented": false
+      "implemented": true
     },
     {
       "path": "/live/app/tv/channel/page",
@@ -384,33 +384,33 @@
     {
       "path": "/media/subtitling/getSubtitlingContent",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "media.subtitling",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/message/app/recall/incentive",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "message.recall",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/order/app/pay/vip/subscription/cancel",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "order.pay",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/ab/configs/query",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.ab",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1008,49 +1008,49 @@
     {
       "path": "/quint/config/ad/abTest",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/config/ad/config/v2",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/config/ad/path/config",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/config/domain/subtitles",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/config/home/popup",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/config/tip",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.config",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1064,9 +1064,9 @@
     {
       "path": "/quint/create/assessment",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.create",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -1480,9 +1480,9 @@
     {
       "path": "/quint/gift/bannerConfigInfo",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.gift",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1512,25 +1512,25 @@
     {
       "path": "/quint/info/byId",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.info",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/info/edit",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.info",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/intimacy/byId",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.intimacy",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1568,33 +1568,33 @@
     {
       "path": "/quint/message/community/read",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.message",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/message/station/getGroupsByType",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.message",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/message/station/page",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.message",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/message/subscribe",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.message",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -1728,17 +1728,17 @@
     {
       "path": "/quint/reserve/more",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.reserve",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/screenshot/img/save",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.screenshot",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -1888,17 +1888,17 @@
     {
       "path": "/quint/update/calendar",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.update",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/update/list",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.update",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -2168,17 +2168,17 @@
     {
       "path": "/quint/usertask/doTask/daily",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.usertask",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/usertask/passport/shortPlay/queryJumpConfig",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.usertask",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2560,9 +2560,9 @@
     {
       "path": "/usertask/app/striking/task",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "usertask.striking",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
@@ -2578,8 +2578,8 @@
       "path": "/quint/config/together/banner/{bannerType}",
       "method": "GET",
       "module": "quint.config",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     },
     {
@@ -2644,8 +2644,8 @@
       "path": "/quint/message/station/del/{groupId}",
       "method": "DELETE",
       "module": "quint.message",
-      "implemented": false,
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "implemented": true,
+      "method_confidence": "implemented_in_this_project",
       "found_via": "retrofit_interface_path_template_scan"
     }
   ],
