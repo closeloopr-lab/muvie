@@ -59,27 +59,43 @@ Build on your own machine and send me any compiler errors.
 **Live Swagger doc (no server needed to view it):**
 https://claude.ai/artifact/Wa4x6W1ozhC33bZ3LrWLPg
 
-320 endpoint paths — the entire confirmed surface, not just the core loop —
-were extracted directly from literal strings and `@SerializedName`-annotated
-model fields in the researched client's own decompiled/dex-verified code.
-All 320 are routable in this backend:
+330 endpoint paths — the entire confirmed surface, not just the core loop —
+are catalogued in `api-surface.json`. All 330 are routable in this backend:
 
-- 8 have a genuine original implementation (see the table below).
-- The other 312 are served by `UnimplementedEndpointController`, which loads
-  `src/main/resources/api-surface.json` (the full registry: path, module,
-  and an honestly-labeled inferred HTTP method) and responds `501` with the
+- **11 have a genuine original implementation** (see the table below).
+- The other **319** are served by `UnimplementedEndpointController`, which
+  loads `src/main/resources/api-surface.json` and responds `501` with the
   path/module/confidence info rather than a bare `404` — so the full client
   surface is reachable and self-documenting, without pretending to have
   business logic we never captured.
+- **HTTP methods for 316 of the 320 originally-catalogued paths are
+  confirmed, not guessed** — extracted directly from the client's own
+  Retrofit service-interface annotations (`net/OooOO0.java` in the
+  decompiled tree defines every API call as an interface method; its
+  `@GET`/`@POST`/`@PUT`/`@DELETE`-equivalent annotations survived
+  decompilation as distinct, consistently-used annotation classes, just
+  without their original human-readable names — matching each one's usage
+  pattern against known calls resolved all four). Only the remaining 4
+  paths (ones not found as a literal string in that interface file) still
+  carry a naming-convention guess, flagged `x-method-confidence:
+  inferred_from_path_naming_not_confirmed` in the OpenAPI doc.
+- **10 additional endpoints were found** by scanning that same interface
+  file for `@Path`-templated routes (e.g. `/quint/media/{infoPath}`) that
+  the original literal-string grep missed entirely — these are listed with
+  `found_via: retrofit_interface_path_template_scan` in the registry.
 - `src/main/resources/static/openapi.json` is the same registry rendered as
   an OpenAPI 3.0.3 spec (also what the published Swagger doc above renders).
-  HTTP methods on the 312 unimplemented paths are a **naming-convention
-  guess** (no Retrofit annotations survived decompilation to confirm them) —
-  flagged per-operation as `x-method-confidence`.
 - 4 more paths (`*.json` / `ad_config_v2`) look like static CDN-served
   config files rather than API calls (consistent with the `static.ussss.cc`
   / `static.tudason.com` config domains found during the original PCAP/code
   research) and are listed separately in `api-surface.json`, not routed here.
+
+**What this does and doesn't mean for "does this make the app work":**
+confirmed paths + confirmed HTTP verbs is complete coverage of *where*
+requests go and *how* — it is not request/response contracts. Only the 11
+implemented endpoints have real field-level request/response schemas (read
+out of actual `@SerializedName`-annotated POJOs); the other 319 are a
+verified map of the territory, not working business logic.
 
 ## Confirmed real endpoints implemented here
 
@@ -93,6 +109,9 @@ All 320 are routable in this backend:
 | POST | `/usertask/app/short-drama/coin/sign-in?userId=` | Daily coin reward (placeholder amount) |
 | GET | `/usertask/app/short-drama/coin/tasks` | Placeholder task list |
 | POST | `/usertask/app/short-drama/coin/tasks/ad/reward/verify` | Stubbed — real version must verify server-to-server with the ad network |
+| GET | `/quint/auth/userInfo?userId=` | Profile/account/VIP info — field names from the real `UserInfo.java` POJO |
+| POST | `/quint/behavior/app/addWatchHistory?userId=` | Batched watch-progress upload (real client sends an array, confirmed from the Retrofit interface's `List<AddWatchHistoryItemData>` parameter) |
+| GET | `/quint/behavior/app/findBatchWatchHistory?userId=` | Read back stored watch progress (real client call takes no parameters at all — see code comment on why we still require `userId` here) |
 | GET | `/api/handshake/public-key` | This server's RSA public key (start of the signing handshake; not a real-app path, our own) |
 
 The real client's actual surface is far larger (hundreds of endpoints —
