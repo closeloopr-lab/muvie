@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: shortreel-backend
+  datasource:
+    url: jdbc:h2:mem:shortreel;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+shortreel:
+  video:
+    # Shared secret used to HMAC-sign playback tokens (Akamai-style token-auth).
+    # In production this comes from an env var / secrets manager, never checked into git.
+    signing-key: "CHANGE_ME_32_BYTE_MINIMUM_SECRET_KEY_xxxx"
+    token-ttl-seconds: 300
+    cdn-base-url: "https://cdn.example.com"
+  coins:
+    unlock-cost: 30
+  security:
+    # Project-owned RSA keypair for the request-signing handshake (see
+    # RequestSigningService / RsaKeyPairProvider). Generate your own with:
+    #   mvn compile exec:java -Dexec.mainClass=com.shortreel.security.SigningKeyGenerator
+    # Left blank here on purpose: RsaKeyPairProvider falls back to generating
+    # a throwaway keypair on boot when these are unset, which is fine for a
+    # single local dev instance but WILL break multi-instance or
+    # restart-persistent deployments (every instance would hand out a
+    # different public key). Set both env vars before deploying for real:
+    rsa-public-key: "${SHORTREEL_RSA_PUBLIC_KEY:}"
+    rsa-private-key: "${SHORTREEL_RSA_PRIVATE_KEY:}"
