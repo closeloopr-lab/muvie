@@ -1,31 +1,44 @@
 # ShortReel backend (Java / Spring Boot)
 
-Catalog + coin wallet + signed playback URLs + a request-signing/anti-tamper
-layer for the short-drama streaming platform.
+Catalog + coin wallet + paid-video unlock + signed playback URLs + a
+request-signing/anti-tamper layer for a short-drama streaming platform.
 
-## Provenance — what this is and isn't
+## Provenance — read this first
 
-This project implements the **architectural patterns** found while
+This rebuild is scoped strictly to what was actually confirmed while
 researching a commercial short-drama Android app (iJiami-protected,
-decompiled and verified down to raw DEX bytecode with androguard). It is an
-original implementation, not a copy:
+decompiled and verified down to raw DEX bytecode with androguard, 52 memory
+dumps). Three categories of content in this repo, labeled consistently in
+code comments:
 
-- **All cryptographic keys here are freshly generated for this project**
-  (see `SigningKeyGenerator`) — none are taken from, or interoperable with,
-  the researched app's actual servers.
-- **No brand names, package names, class names, or identifiers from the
-  researched app appear anywhere in this code.**
-- Where the researched scheme had a known weakness (AES-ECB for the
-  signing payload), this implementation deliberately upgrades it
-  (AES-GCM / direct keyed hashing) rather than reproducing the weakness —
-  see the comments in `RequestSigningService` for exactly what changed and
-  why.
-- The one thing genuinely carried over is the *shape* of the techniques —
-  hybrid RSA+AES request signing, a per-request random session key, a
-  device-binding HMAC, HMAC-signed time-limited CDN playback URLs, a
-  coin/VIP unlock economy — because those are general, well-established
-  API-security and content-monetization patterns, not anyone's proprietary
-  secret.
+1. **Confirmed from the client's own compiled code** — endpoint paths
+   (grepped as literal strings directly out of the app's own classes) and
+   JSON field names (read directly off the client's own `@SerializedName`
+   -annotated request/response model classes). These are real, not guessed:
+   e.g. `/quint/media/playInfo`, `/quint/order/paidVideo/unlock`, and fields
+   like `contentId`/`episodeId`/`buyMode`/`paidType`/`mediaUrl`.
+2. **Original implementation** — every line of actual business logic
+   (what the server does when those endpoints are hit), every cryptographic
+   key, and the request-signing handshake's construction. We only ever saw
+   the client's side of that contract — what it sends and expects back —
+   never the real server's internals, so this is this project's own design
+   built to satisfy that contract.
+3. **Explicitly flagged placeholders** — anywhere a real numeric value
+   (coin prices, reward amounts, starting balance) or an enum's precise
+   meaning (what `paidType=2` actually means) was never captured
+   server-side, it's marked `_INFERRED` or `PLACEHOLDER` in code and must be
+   decided by you before this is a real product.
+
+One thing intentionally **not** reproduced: the researched client's real
+server used a version/review-status field to detect when it was running
+under app-store review and hide aggressive monetization prompts only from
+reviewers. That's deceptive review behavior, not just a style choice —
+`ConfigController` here returns the same status to everyone, always.
+
+No brand names, package names, or other identifiers belonging to the
+researched app appear anywhere in this code, and no API keys or trust
+material from it were reused — see `security/` for the independent,
+freshly-generated signing scheme.
 
 ## Build & run
 
@@ -34,65 +47,57 @@ mvn spring-boot:run
 ```
 
 Runs on `http://localhost:8080` with an in-memory H2 database (console at
-`/h2-console`). Swap the `postgresql` driver in to point at a real database
-for anything beyond local testing — the datasource URL is in
-`src/main/resources/application.yml`.
+`/h2-console`, exempt from request signing). Swap in the `postgresql`
+driver for anything beyond local testing.
 
-**Note:** I wrote and reviewed all of this code by hand in my own sandbox, but
-I could not actually compile or run it here — my workspace's network is
-locked to a handful of package registries (npm, PyPI, crates.io, Go modules)
-and does not include Maven Central, so `mvn` here can't pull Spring Boot's
-dependencies. Build it on your own machine, where Maven Central is reachable,
-and send me any compiler errors — happy to fix on sight.
+**Note:** written and reviewed by hand, but not compiled in this sandbox —
+Maven Central isn't reachable from here (see earlier note in git history).
+Build on your own machine and send me any compiler errors.
 
-## What's wired up
+## Confirmed real endpoints implemented here
 
-### Catalog & monetization
-- `GET /api/series` / `GET /api/series/{id}` — catalog
-- `GET /api/playback/{episodeId}?userId=...` — returns a short-lived (5 min),
-  HMAC-signed playback URL, but only if the episode is free or already
-  unlocked for that user. Nobody ever gets a bare, permanent CDN URL.
-- `POST /api/unlock/coins` — spend coins to unlock one episode (idempotent,
-  checks balance, records an `UnlockRecord`)
-- `POST /api/unlock/ad-reward` — unlock via rewarded ad (intended to be
-  called only from the ad network's server-to-server reward postback, not
-  directly from the client)
+| Method | Path (confirmed) | What it does here |
+|---|---|---|
+| GET | `/quint/album/home` | Flat catalog list |
+| GET | `/quint/album/detail?contentId=` | One series' detail |
+| GET | `/quint/media/playInfo?episodeId=&userId=` | Playback info; `mediaUrl` is our own signed, short-lived URL, empty if locked |
+| POST | `/quint/order/paidVideo/unlock?userId=` | Attempts unlock via coins/VIP/ad-reward; returns `NO_NEED`/`LOCK`/`UNLOCK` |
+| GET | `/quint/config/version/info/get` | Version/status config — same answer for everyone, no review-cloaking |
+| POST | `/usertask/app/short-drama/coin/sign-in?userId=` | Daily coin reward (placeholder amount) |
+| GET | `/usertask/app/short-drama/coin/tasks` | Placeholder task list |
+| POST | `/usertask/app/short-drama/coin/tasks/ad/reward/verify` | Stubbed — real version must verify server-to-server with the ad network |
+| GET | `/api/handshake/public-key` | This server's RSA public key (start of the signing handshake; not a real-app path, our own) |
 
-### Request-signing / anti-tamper layer (new)
-- `GET /api/handshake/public-key` — the one endpoint exempt from signature
-  checking; hands a client this server's RSA public key to start the
-  handshake.
-- `RequestSigningFilter` enforces signing on every other `/api/**` call:
-  client generates a random per-request AES session key, RSA-encrypts it
-  with the server's public key (`X-Session-Key`), signs a canonical
-  representation of the request with it (`X-Signature`), and sends a
-  timestamp (`X-Timestamp`) the server checks against a 5-minute replay
-  window.
-- `X-Device-Binding` (optional) — an HMAC-SHA256 over a client-held device
-  identifier, keyed by the per-request session key, so a leaked/replayed
-  session key alone isn't enough to impersonate a different device.
-- See the Javadoc on `RequestSigningService` for the exact handshake steps,
-  and `CanonicalRequestBuilder` for how GET query params / POST JSON bodies
-  are turned into the string that gets signed.
-- Generate your own production keypair with:
-  ```
-  mvn compile exec:java -Dexec.mainClass=com.shortreel.security.SigningKeyGenerator
-  ```
-  and set `SHORTREEL_RSA_PUBLIC_KEY` / `SHORTREEL_RSA_PRIVATE_KEY` as env
-  vars (see `application.yml`) — never commit real key material.
+The real client's actual surface is far larger (hundreds of endpoints —
+social features, watch history, comments, device management, multiple VIP
+tiers, coin-card exchange, etc. — all confirmed present by the same string
+search). This pass covers the core watch → paywall → unlock loop; extending
+to any other confirmed path is straightforward using the same approach
+(grep the client for the path and its model class, implement the shape,
+write original logic behind it).
+
+## Request-signing / anti-tamper layer
+
+Unchanged from the prior pass — `RequestSigningFilter` now protects the
+real path prefixes above (`/quint/`, `/usertask/`, `/order/`, `/commodity/`,
+`/account/`) instead of a placeholder `/api/` namespace. See
+`RequestSigningService`'s Javadoc for the handshake steps, and generate
+your own keypair with:
+```
+mvn compile exec:java -Dexec.mainClass=com.shortreel.security.SigningKeyGenerator
+```
 
 ## What's deliberately not done yet
 
-- **Auth**: `SecurityConfig` currently permits everything at the Spring
-  Security layer (the signing filter above is separate and always active).
-  Needs a decision — anonymous device-based accounts (zero-friction, what
-  this app category usually does) vs. email/phone signup — before wiring
-  real JWT auth (`jjwt` is already on the classpath for this).
-- **Real CDN**: `VideoTokenService` signs URLs in the same HMAC/ACL/expiry
-  shape Akamai's EdgeAuth uses, but there's no CDN behind it yet. Cloudflare
-  Stream or Mux both do transcode + signed playback out of the box and
-  would be far less to stand up than self-hosting Akamai-style edge auth.
-- **Payments**: coin purchases aren't wired to a real payment processor yet
-  — Stripe or Play Billing, your call.
-- **Client reference implementation**: there's no Android/mobile client in
-  this repo yet — just the backend contract described above.
+- **Auth**: `SecurityConfig` permits everything at the Spring Security
+  layer; the signing filter is separate and always active. Real user
+  identity (anonymous device-based vs. email/phone) still needs deciding.
+- **Real CDN**: `VideoTokenService` signs URLs in Akamai-EdgeAuth shape
+  (confirmed from an earlier PCAP capture of the real app's CDN traffic),
+  but there's no actual CDN/storage behind `mediaAssetKey` yet.
+- **Payments**: no real payment processor wired to the coin/VIP purchase
+  flow.
+- **The ~300+ other confirmed endpoints** not covered in this pass (social/
+  community features, watch history, device management, multi-tier VIP,
+  coin-card exchange, etc.) — see the full path list we extracted if you
+  want any of these prioritized next.

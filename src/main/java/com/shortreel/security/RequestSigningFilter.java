@@ -18,12 +18,18 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * Applies {@link RequestSigningService} to every request under /api/**
- * except the handshake endpoint itself (which hands out the server's RSA
- * public key) and anything explicitly excluded in application.yml.
+ * Applies {@link RequestSigningService} to every request under the real,
+ * dex-confirmed API namespaces (/quint/**, /usertask/**, /order/**,
+ * /commodity/**, /account/**) except the handshake endpoint itself (which
+ * hands out the server's RSA public key) and the H2 console used for local
+ * dev.
  */
 @Component
 public class RequestSigningFilter extends OncePerRequestFilter {
+
+    private static final String[] SIGNED_PREFIXES = {
+            "/quint/", "/usertask/", "/order/", "/commodity/", "/account/"
+    };
 
     private final RequestSigningService signingService;
 
@@ -34,9 +40,15 @@ public class RequestSigningFilter extends OncePerRequestFilter {
     @Override
     protected boolean shouldNotFilter(HttpServletRequest request) {
         String path = request.getRequestURI();
-        return !path.startsWith("/api/")
-                || path.equals("/api/handshake/public-key")
-                || path.startsWith("/api/public/");
+        if (path.equals("/api/handshake/public-key") || path.startsWith("/h2-console")) {
+            return true;
+        }
+        for (String prefix : SIGNED_PREFIXES) {
+            if (path.startsWith(prefix)) {
+                return false; // signed
+            }
+        }
+        return true; // not a recognized API namespace -> don't apply signing
     }
 
     @Override

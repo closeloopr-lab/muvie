@@ -13,7 +13,12 @@ public class AppUser {
     @Column(nullable = false, unique = true)
     private String deviceOrAccountId;
 
-    private int coinBalance = 120; // matches the frontend prototype's starting balance
+    // PLACEHOLDER: the researched client has a full coin economy (sign-in
+    // bonuses, task rewards, per-episode prices) but we never captured the
+    // server's actual starting balance or pricing — only that the wire
+    // contract uses a `price` (long) field per UnlockPaidVideoRequestDto.
+    // Pick real values when you decide your own economy.
+    private int coinBalance = 0;
 
     private boolean vip = false;
 
