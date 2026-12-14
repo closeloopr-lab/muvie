@@ -18,7 +18,8 @@ import java.time.Instant;
 public class UserSocialAction {
 
     public enum ActionType {
-        WATCH_LATER, TV_LIVE_FAVORITE, STAR_VOTE, STAR_SIGNIN
+        WATCH_LATER, TV_LIVE_FAVORITE, STAR_VOTE, STAR_SIGNIN,
+        FAVORITE, WANT_WATCH, RESERVE
     }
 
     @Id
