@@ -2,6 +2,7 @@ package com.shortreel.controller;
 
 import com.shortreel.dto.AlbumItemDto;
 import com.shortreel.model.Album;
+import com.shortreel.model.ContentStatus;
 import com.shortreel.repository.AlbumRepository;
 import org.springframework.web.bind.annotation.*;
 
@@ -30,8 +31,9 @@ public class HomeDiscoveryController {
         this.albumRepository = albumRepository;
     }
 
+    // PUBLISHED only — DRAFT/ARCHIVED albums never reach a client.
     private List<AlbumItemDto> allAlbums() {
-        return albumRepository.findAll().stream().map(this::toDto).toList();
+        return albumRepository.findByStatus(ContentStatus.PUBLISHED).stream().map(this::toDto).toList();
     }
 
     @GetMapping("/quint/homePage/getHome")
@@ -63,7 +65,10 @@ public class HomeDiscoveryController {
 
     @GetMapping("/quint/movieDrama/get")
     public Optional<AlbumItemDto> movieDramaGet(@RequestParam(required = false) String contentId) {
-        return contentId == null ? Optional.empty() : albumRepository.findById(contentId).map(this::toDto);
+        if (contentId == null) return Optional.empty();
+        return albumRepository.findById(contentId)
+                .filter(a -> a.getStatus() == ContentStatus.PUBLISHED)
+                .map(this::toDto);
     }
 
     @GetMapping("/quint/movieDrama/getMovieDramaPartAttr")

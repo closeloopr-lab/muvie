@@ -25,8 +25,32 @@ shortreel:
     signing-key: "CHANGE_ME_32_BYTE_MINIMUM_SECRET_KEY_xxxx"
     token-ttl-seconds: 300
     cdn-base-url: "https://cdn.example.com"
+    cloudflare:
+      # Cloudflare Stream's account-agnostic playback domain — see
+      # VideoTokenService.resolvePlaybackUrl / CloudflareStreamService.
+      playback-base-url: "${SHORTREEL_CLOUDFLARE_PLAYBACK_BASE_URL:https://videodelivery.net}"
+      api-base-url: "${SHORTREEL_CLOUDFLARE_API_BASE_URL:https://api.cloudflare.com/client/v4}"
+      # Required for the admin/upload tool's video upload endpoints to
+      # actually reach Cloudflare. Left blank here on purpose — set both
+      # env vars before using /admin/episodes/{id}/video for real.
+      account-id: "${SHORTREEL_CLOUDFLARE_ACCOUNT_ID:}"
+      api-token: "${SHORTREEL_CLOUDFLARE_API_TOKEN:}"
   coins:
     unlock-cost: 30
+  admin:
+    # Signing secret for the admin tool's own JWTs (POST /admin/auth/login).
+    # Entirely separate from shortreel.security's RSA handshake keypair,
+    # which is the mobile client's request-signing layer and has no
+    # business guarding admin requests. Generate a real 32+ byte secret
+    # and set it via env var before deploying.
+    jwt-secret: "${SHORTREEL_ADMIN_JWT_SECRET:CHANGE_ME_32_BYTE_MINIMUM_ADMIN_JWT_SECRET}"
+    jwt-ttl-seconds: 28800 # 8h
+    # Dev-convenience bootstrap: if no AdminUser row exists at startup, one
+    # is created from these values (see AdminUserBootstrap). Set both via
+    # env var for anything beyond local dev — and change the password
+    # immediately in a real deployment, this is not meant to be permanent.
+    bootstrap-username: "${SHORTREEL_ADMIN_BOOTSTRAP_USERNAME:admin}"
+    bootstrap-password: "${SHORTREEL_ADMIN_BOOTSTRAP_PASSWORD:change-me-admin-123}"
   security:
     # Project-owned RSA keypair for the request-signing handshake (see
     # RequestSigningService / RsaKeyPairProvider). Generate your own with:

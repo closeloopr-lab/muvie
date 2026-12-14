@@ -2,11 +2,18 @@ package com.shortreel.model;
 
 import jakarta.persistence.*;
 
+import java.time.Instant;
+
 /**
  * One episode within an Album. Field names track the real wire contract
  * (see MoviePlayInfoDto / UnlockPaidVideoRequestDto) — mediaAssetKey is our
  * own storage addressing, never sent to a client directly (VideoTokenService
  * turns it into a short-lived signed URL first).
+ *
+ * status/createdAt added for the admin/upload tool: an Episode is created
+ * as DRAFT and is invisible to every client-facing endpoint until an admin
+ * publishes it (and, transitively, its parent Album) — see ContentStatus
+ * and the /admin/albums/{id}/episodes and /admin/episodes controllers.
  */
 @Entity
 @Table(name = "episode")
@@ -33,6 +40,13 @@ public class Episode {
     /** Placeholder price in whatever unit UnlockPaidVideoRequestDto.price represents (coins, cents — undetermined). */
     private long price = 0;
 
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private ContentStatus status = ContentStatus.DRAFT;
+
+    @Column(nullable = false, updatable = false)
+    private Instant createdAt = Instant.now();
+
     public String getEpisodeId() { return episodeId; }
     public void setEpisodeId(String episodeId) { this.episodeId = episodeId; }
     public Album getAlbum() { return album; }
@@ -55,4 +69,8 @@ public class Episode {
     public void setPaid(boolean paid) { this.paid = paid; }
     public long getPrice() { return price; }
     public void setPrice(long price) { this.price = price; }
+    public ContentStatus getStatus() { return status; }
+    public void setStatus(ContentStatus status) { this.status = status; }
+    public Instant getCreatedAt() { return createdAt; }
+    public void setCreatedAt(Instant createdAt) { this.createdAt = createdAt; }
 }

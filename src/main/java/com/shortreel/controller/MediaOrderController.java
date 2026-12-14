@@ -60,7 +60,7 @@ public class MediaOrderController {
                 .orElseThrow(() -> new NoSuchElementException("unknown episodeId"));
         DownloadInfoDto dto = new DownloadInfoDto();
         dto.episodeId = episodeId;
-        dto.downloadUrl = videoTokenService.generateSignedPlaybackUrl(episode.getMediaAssetKey());
+        dto.downloadUrl = videoTokenService.resolvePlaybackUrl(episode.getMediaAssetKey());
         dto.expiresAtEpochMs = System.currentTimeMillis() + 3600_000L;
         return dto;
     }

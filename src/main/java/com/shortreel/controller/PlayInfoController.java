@@ -2,6 +2,7 @@ package com.shortreel.controller;
 
 import com.shortreel.dto.MoviePlayInfoDto;
 import com.shortreel.dto.VideoDefinitionDto;
+import com.shortreel.model.ContentStatus;
 import com.shortreel.model.Episode;
 import com.shortreel.repository.EpisodeRepository;
 import com.shortreel.service.PaidVideoUnlockService;
@@ -32,7 +33,10 @@ public class PlayInfoController {
 
     @GetMapping("/quint/media/playInfo")
     public MoviePlayInfoDto playInfo(@RequestParam String episodeId, @RequestParam Long userId) {
+        // DRAFT/ARCHIVED episodes (created/unpublished via the /admin tool)
+        // are never playable, even if a client already has the episodeId.
         Episode episode = episodeRepository.findById(episodeId)
+                .filter(e -> e.getStatus() == ContentStatus.PUBLISHED)
                 .orElseThrow(() -> new NoSuchElementException("unknown episodeId"));
 
         UnlockResult status = unlockService.checkStatus(userId, episodeId);
@@ -52,7 +56,7 @@ public class PlayInfoController {
             return dto;
         }
 
-        dto.setMediaUrl(videoTokenService.generateSignedPlaybackUrl(episode.getMediaAssetKey()));
+        dto.setMediaUrl(videoTokenService.resolvePlaybackUrl(episode.getMediaAssetKey()));
         dto.setCurrentDefinition("720p");
         dto.setDefinitionList(List.of(
                 new VideoDefinitionDto("480p", "480p", "Standard definition", false, false, false, false),

@@ -2,6 +2,7 @@ package com.shortreel.controller;
 
 import com.shortreel.dto.*;
 import com.shortreel.model.Album;
+import com.shortreel.model.ContentStatus;
 import com.shortreel.repository.AlbumRepository;
 import org.springframework.web.bind.annotation.*;
 
@@ -25,9 +26,11 @@ public class SearchController {
         this.albumRepository = albumRepository;
     }
 
+    // PUBLISHED only — DRAFT/ARCHIVED albums never reach a client, search included.
     private List<AlbumItemDto> searchAlbums(String keyword) {
         if (keyword == null || keyword.isBlank()) return List.of();
-        return albumRepository.findByTitleContainingIgnoreCase(keyword).stream().map(this::toDto).toList();
+        return albumRepository.findByStatusAndTitleContainingIgnoreCase(ContentStatus.PUBLISHED, keyword)
+                .stream().map(this::toDto).toList();
     }
 
     @PostMapping("/aggregation/search/searchAlbum")

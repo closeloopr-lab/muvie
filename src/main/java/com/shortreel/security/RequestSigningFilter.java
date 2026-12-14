@@ -23,6 +23,14 @@ import java.util.Map;
  * /commodity/**, /account/**) except the handshake endpoint itself (which
  * hands out the server's RSA public key) and the H2 console used for local
  * dev.
+ *
+ * /admin/** is also explicitly excluded: none of SIGNED_PREFIXES matches
+ * it, so this filter would already never apply there, but the admin/upload
+ * tool's requirements call out specifically that this filter "must never
+ * apply" to it — this makes that guarantee explicit and future-proof
+ * (survives SIGNED_PREFIXES ever being broadened) rather than incidental.
+ * Admin auth is entirely separate (AdminJwtAuthenticationFilter, on its
+ * own SecurityFilterChain — see SecurityConfig).
  */
 @Component
 public class RequestSigningFilter extends OncePerRequestFilter {
@@ -40,7 +48,7 @@ public class RequestSigningFilter extends OncePerRequestFilter {
     @Override
     protected boolean shouldNotFilter(HttpServletRequest request) {
         String path = request.getRequestURI();
-        if (path.equals("/api/handshake/public-key") || path.startsWith("/h2-console")) {
+        if (path.equals("/api/handshake/public-key") || path.startsWith("/h2-console") || path.startsWith("/admin/")) {
             return true;
         }
         for (String prefix : SIGNED_PREFIXES) {
