@@ -1,7 +1,7 @@
 {
   "source": "String literals + @SerializedName model fields grepped directly from the researched client's own decompiled/dex-verified code. Paths are real; HTTP methods are a naming-convention guess except where marked implemented.",
   "total_endpoints": 320,
-  "implemented_count": 11,
+  "implemented_count": 36,
   "static_config_files": [
     "/ad_config_v2",
     "/config/ad_config.json",
@@ -480,105 +480,105 @@
     {
       "path": "/quint/auth/cancel",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/checkVipSubscription",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/auth/loggedIn/devices",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/auth/loggedIn/logout",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/logoutWithFcmToken",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/masterDevice/checkCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/quint/auth/masterDevice/sendCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/mobile/login",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/refresh",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/sendCancelCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/sendCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/sendEmailCancelCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/quint/auth/third/login",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -592,9 +592,9 @@
     {
       "path": "/quint/auth/verifyEmailCancelCaptcha",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "quint.auth",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
@@ -2376,89 +2376,89 @@
     {
       "path": "/user/mobile/captcha/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/mobile/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobile/countryCode/get",
       "method": "GET",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/mobile/forgot/captcha/check",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/mobile/forgot/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobile/login",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobile/pwd/reset",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobile/query",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "get"
     },
     {
       "path": "/user/mobile/registerAndLogin",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobile",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobileBind/bind/submit",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobileBind",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {
       "path": "/user/mobileBind/captcha/send",
       "method": "POST",
-      "method_confidence": "confirmed_from_retrofit_interface",
+      "method_confidence": "implemented_in_this_project",
       "module": "user.mobileBind",
-      "implemented": false,
+      "implemented": true,
       "method_before_merge": "post"
     },
     {

@@ -3,16 +3,21 @@ package com.shortreel.controller;
 import com.shortreel.dto.UserInfoDto;
 import com.shortreel.model.AppUser;
 import com.shortreel.repository.AppUserRepository;
-import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.NoSuchElementException;
 
 /**
- * Path and HTTP method both confirmed from the researched client:
- * GET /quint/auth/userInfo (the "GET" is read directly off the client's
- * own Retrofit interface annotation, not guessed from the path).
+ * Path and HTTP method both confirmed from the researched client's own
+ * Retrofit interface: POST /quint/auth/userInfo — note this is POST despite
+ * taking no body, which an earlier pass here got wrong (had it as GET,
+ * going on the "reading info" intuition instead of checking the confirmed
+ * annotation). The real app is not uniformly RESTful: several other
+ * parameterless "info" reads in /quint/auth/* are POST too (refresh,
+ * checkVipSubscription), while others (loggedIn/devices) are GET — verb
+ * choice here is a per-endpoint design decision, not a pattern to assume.
  */
 @RestController
 public class UserController {
@@ -23,7 +28,7 @@ public class UserController {
         this.appUserRepository = appUserRepository;
     }
 
-    @GetMapping("/quint/auth/userInfo")
+    @PostMapping("/quint/auth/userInfo")
     public UserInfoDto userInfo(@RequestParam Long userId) {
         AppUser user = appUserRepository.findById(userId)
                 .orElseThrow(() -> new NoSuchElementException("unknown userId"));
